@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartShop</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>SmartShop</h1>
+  <nav>
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    <ul id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero">
+  <h2>Welcome to SmartShop</h2>
+  <p>Modern responsive shopping website</p>
+</section>
+
+<section class="products">
+
+  <article onclick="openModal('Blue Shirt','$20')">
+    <img src="images/item1.jpg" alt="Blue Shirt">
+    <h3>Blue Shirt</h3>
+    <p>$20</p>
+  </article>
+
+  <article onclick="openModal('Shoes','$50')">
+    <img src="images/item2.jpg" alt="Shoes">
+    <h3>Shoes</h3>
+    <p>$50</p>
+  </article>
+
+</section>
+
+<section>
+  <h2>FAQ</h2>
+
+  <button onclick="toggleFAQ('faq1')">What is SmartShop?</button>
+  <p id="faq1" class="hidden">It is a front-end e-commerce prototype.</p>
+
+  <button onclick="toggleFAQ('faq2')">Is it real shopping?</button>
+  <p id="faq2" class="hidden">No, it's a UI prototype only.</p>
+
+</section>
+
+</main>
+
+<!-- MODAL -->
+<div id="modal" class="modal hidden">
+  <div class="modal-content">
+    <span onclick="closeModal()" style="cursor:pointer;">&times;</span>
+    <h3 id="modalTitle"></h3>
+    <p id="modalPrice"></p>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 SmartShop</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
